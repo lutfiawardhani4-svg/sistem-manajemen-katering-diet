@@ -70,7 +70,7 @@ Ganti sandi demo sebelum dipakai pada server yang dapat diakses publik.
 | 11. Exception handling | `InvalidMealPlanException` dipakai pada aturan kalori di `MealPlanService`, lalu ditangani controller. |
 | 12. Relasi objek/database | Model `User`, `MealPlanRecord`, `MenuItem`, `AllergyProfile`, `Delivery`, `Invoice`; relasi Eloquent dan migrations. |
 | 13. MVC & Service Layer | Route → controller → `MealPlanService`/domain → model → Blade. Middleware `role` tersedia untuk pembatasan admin. |
-| 14. Testing & publikasi | Feature test di `tests/Feature`; README ini. Tambahkan screenshot, URL video demo, repository publik, dan riwayat commit bertahap sebelum pengumpulan. |
+| 14. Testing & publikasi | Feature test di `tests/Feature`; screenshot dashboard ada di `docs/screenshots/dashboard.png`; video demo dan screenshot laporan masih perlu ditambahkan. |
 
 ## Database
 
@@ -80,10 +80,18 @@ Tabel: `users`, `meal_plan_records`, `menu_items`, `allergy_profiles`, `deliveri
 
 Buat database kosong bernama `rasa_sehat` melalui phpMyAdmin. Di `.env`, ubah koneksi menjadi `DB_CONNECTION=mysql`, isi `DB_HOST=127.0.0.1`, `DB_PORT=3306`, `DB_DATABASE=rasa_sehat`, `DB_USERNAME=root`, dan `DB_PASSWORD=` sesuai konfigurasi MySQL lokal. Jalankan `php artisan config:clear`, lalu `php artisan migrate --seed`. Untuk demo saat ini SQLite tetap menjadi pilihan bawaan.
 
+## Screenshot aplikasi
+
+### Dashboard admin
+
+![Dashboard admin Rasa Sehat](docs/screenshots/dashboard.png)
+
+Screenshot laporan dan video demo YouTube masih perlu ditambahkan setelah disiapkan.
+
 ## Demo dan publikasi
 
-- Screenshot aplikasi: simpan screenshot dashboard dan laporan setelah menjalankan aplikasi, lalu tambahkan gambar ke README sebelum pengumpulan.
 - Video YouTube 15–20 menit: **tambahkan tautan setelah merekam demo dengan kamera aktif**.
-- GitHub: buat repository `pbo-laravel-07-katering` pada akun mahasiswa dan push progres dengan commit bertahap saat praktikum.
+- Repository publik: [sistem-manajemen-katering-diet](https://github.com/lutfiawardhani4-svg/sistem-manajemen-katering-diet).
+- Lanjutkan riwayat commit bertahap untuk progres praktikum berikutnya.
 
 > Berkas Excel mencantumkan Lutfia Wardhani pada nomor 07 (tema katering), sedangkan baris nomor 37 adalah mahasiswa lain dengan tema peminjaman ruang kampus. Proyek ini mengikuti kecocokan nama mahasiswa pada daftar.
