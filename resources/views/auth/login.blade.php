@@ -1,0 +1,2 @@
+@extends('layout',['title'=>'Masuk'])
+@section('content')<div style="max-width:460px;margin:8vh auto"><div class="card"><h1>Selamat datang 👋</h1><p>Masuk untuk mengelola menu dan langganan makan sehat.</p><form method="post" action="{{ route('login.submit') }}">@csrf<label>Email</label><input name="email" type="email" value="{{ old('email') }}" required autofocus><label>Kata sandi</label><input name="password" type="password" required><p><button>Masuk</button></p></form><p>Belum punya akun? <a href="{{ route('register') }}">Buat akun</a></p></div></div>@endsection
