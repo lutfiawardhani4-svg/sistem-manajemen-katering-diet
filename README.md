@@ -12,9 +12,10 @@ Aplikasi web Laravel untuk mengelola paket menu diet mingguan, nilai kalori, ale
 
 ## Teknologi
 
-- PHP 8.2+
-- Laravel 12
-- SQLite untuk demo lokal; MySQL juga didukung Laravel
+- PHP 8.2.12 (XAMPP)
+- Laravel 12.77.0
+- SQLite untuk demo lokal; Laravel 12 mendukung [MySQL 5.7+](https://laravel.com/php/docs/12.x/database)
+- MariaDB 10.4.32 pada XAMPP yang digunakan (kompatibel dengan MySQL)
 - Blade, Eloquent ORM, PHPUnit
 
 ## Fitur
@@ -70,7 +71,7 @@ Ganti sandi demo sebelum dipakai pada server yang dapat diakses publik.
 | 11. Exception handling | `InvalidMealPlanException` dipakai pada aturan kalori di `MealPlanService`, lalu ditangani controller. |
 | 12. Relasi objek/database | Model `User`, `MealPlanRecord`, `MenuItem`, `AllergyProfile`, `Delivery`, `Invoice`; relasi Eloquent dan migrations. |
 | 13. MVC & Service Layer | Route → controller → `MealPlanService`/domain → model → Blade. Middleware `role` tersedia untuk pembatasan admin. |
-| 14. Testing & publikasi | Feature test di `tests/Feature`; screenshot dashboard ada di `docs/screenshots/dashboard.png`; video demo dan screenshot laporan masih perlu ditambahkan. |
+| 14. Testing & publikasi | Feature test di `tests/Feature`; screenshot dashboard dan laporan ada di `docs/screenshots/`; video demo masih perlu ditambahkan. |
 
 ## Database
 
@@ -86,7 +87,11 @@ Buat database kosong bernama `rasa_sehat` melalui phpMyAdmin. Di `.env`, ubah ko
 
 ![Dashboard admin Rasa Sehat](docs/screenshots/dashboard.png)
 
-Screenshot laporan dan video demo YouTube masih perlu ditambahkan setelah disiapkan.
+### Laporan
+
+![Laporan katering Rasa Sehat](docs/screenshots/reports.png)
+
+Video demo YouTube masih perlu ditambahkan setelah disiapkan.
 
 ## Demo dan publikasi
 
